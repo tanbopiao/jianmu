@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jianmu"
+version = "0.1.0"
+description = "建木 — 共治标准树：成员注册、提案权限校验、枝条由可复算的确定性检查裁决，支持整树序列化。"
+requires-python = ">=3.8"
+
+[tool.setuptools.packages.find]
+where = ["src"]
